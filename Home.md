@@ -121,4 +121,11 @@ _**(no es necessaria l'instal·lació de postgres si fem servir turnkey lapp, ja
  ### 5.1 CONNEXIÓ AMB ODOO
 
  - Odoo escolta el port **8096**, necessitarem anar al nostre navegador i navegar al link:
- - `http://<<server-name>>:8069`
+ - `http://<<server-name>>:8069` en el meu cas serà: `http://192.168.2.105:8069`
+ - Tornarem al punt **2.1** i actualitzarem el punt següent afegint l'ip corresponent:
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_029.png)
+
+ ### 5.2 JA DINS D'ODOO
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_030.png)
