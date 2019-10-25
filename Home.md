@@ -46,7 +46,7 @@ Un cop ja esta tot configurat en la màquina virtual, anirem a la màquina real 
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_013.png)
 
-_**(no es necessaria l'instal·lació de postgres)**_
+_**(no es necessaria l'instal·lació de postgres si fem servir turnkey lapp, ja que esta integrat dins seu!)**_
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_014.png)
 
