@@ -126,6 +126,11 @@ _**(no es necessaria l'instal·lació de postgres si fem servir turnkey lapp, ja
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_029.png)
 
- ### 5.2 JA DINS D'ODOO
+ ### 5.2 CREACIÓ DE BASE DE DADES DINS D'ODOO
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_030.png)
+- Omplenarem les dades i crearem la nostra bd.
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_031.png)
+- En aquest moment ja tens la teva base de dades creada!
+
