@@ -134,3 +134,11 @@ _**(no es necessaria l'instal·lació de postgres si fem servir turnkey lapp, ja
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_031.png)
 - En aquest moment ja tens la teva base de dades creada!
 
+## 6. CREACIÓ DE BASE DE DADES
+
+-`MyDB`, es el nom que li he donat en el pas **5.2** aleshores ja esta creada.
+
+ - `createdb MyDB`
+ - `psql -l`
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_032.png)
