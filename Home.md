@@ -87,7 +87,7 @@ _**(no es necessaria l'instal·lació de postgres si fem servir turnkey lapp, ja
 
 ## 4. INSTAL·LACIÓ PYTHON
 
- ## 4.1 INSTAL·LACIÓ INICIAL
+ ### 4.1 INSTAL·LACIÓ INICIAL
 
  - Comandes necessariès:
 
@@ -100,7 +100,7 @@ _**(no es necessaria l'instal·lació de postgres si fem servir turnkey lapp, ja
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_024.png)
 
- ## 4.2 ARXIU REQUERIMENTS.TXT
+ ### 4.2 ARXIU REQUERIMENTS.TXT
 
  - `pip3 install -r ~/odoo-dev/odoo/requirements.txt`
 
