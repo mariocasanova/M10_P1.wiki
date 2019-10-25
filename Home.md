@@ -7,7 +7,8 @@ Màquina virtual _**TURNKEY LAPP**_ - `https://www.turnkeylinux.org/lapp` (desca
 
 ## 1. TURNEKY LAPP
 
-Un cop descarregada l'execuratem i crearem la nostra màquina virtual 'Turnkey Lapp' , avançarem ens el pasos crean't una nova contrasenya, .. (l'usuari serà **root** )
+Un cop descarregada l'execuratem i crearem la nostra màquina virtual `Turnkey Lapp` , avançarem ens el pasos crean't una nova contrasenya, .. (l'usuari serà **root** ).
+
 Desprès d'aixó rebrem unes **IP's** , les quals es important que emmagatzemem les quals són:
 
 
@@ -17,7 +18,7 @@ Desprès d'aixó rebrem unes **IP's** , les quals es important que emmagatzemem 
 
 ### 2.1 CONFIGURACIÓ NAVEGADOR
 
-Un cop ja esta tot configurat en la màquina virtual, anirem a la màquina real al nostre navegador i habilitarem la connexió amb les nostres IP's donades en la imatge anterior, d'aquesta manera:
+Un cop ja esta tot configurat en la màquina virtual, anirem a la màquina real al nostre navegador i **habilitarem** la connexió amb les nostres IP's donades en la imatge anterior, d'aquesta manera:
 
 - Anirem als paràmetres de xarxa: 
 
@@ -27,21 +28,21 @@ Un cop ja esta tot configurat en la màquina virtual, anirem a la màquina real 
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_007.png)
 
-( **Important:**  en la casella 'Sense servidor intermediari per a' ), tindrem que afegir totes les **IP's** donades per _turnkey lapp_ , separades per ','.
+( **Important:**  en la casella `Sense servidor intermediari per a` ), tindrem que afegir totes les **IP's** donades per _turnkey lapp_ , separades per `,`.
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_009.png)
 
 ### 2.2 CONNECTAR-NOS DES D'EL NAVEGADOR
 
-- Buscarem la nostra ip 'WebShell' , i l'afegirem al navegador afegin't 'https://' davant.
+- Buscarem la nostra ip `WebShell` , i l'afegirem al navegador afegin't `https://` davant.
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_010.png)
 
-- I ens conectarem (primer de tot ens dira **lapp login** )
+- I ens conectarem (primer de tot ens dira **lapp login**)
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_011.png)
 
-(El login serà **root** , i seguidament introduirem la nostra **contrasenya** , si tot es correcte ens conectarà amb **root** a la ip esmentada).
+(El login serà **root**, i seguidament introduirem la nostra **contrasenya**, si tot es correcte ens conectarà amb **root** a la ip esmentada).
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_013.png)
 
@@ -49,20 +50,22 @@ _**(no es necessaria l'instal·lació de postgres)**_
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_014.png)
 
-## 3. INSTAL·LACIÓ ODOO
+## 3. INSTAL·LACIÓ `ODOO`
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_015.png)
 
-## 3.1 CONFIGURACIÓ PROXY, CLONACIÓ GIT 'ODOO'
+## 3.1 CONFIGURACIÓ PROXY, CLONACIÓ GIT `ODOO`
 
-- En el moment de clonar el git de odoo al nostre, necessitarem modificar l'arxiu **/etc/profile** , de la següent manera:
+- En el moment de clonar el git de odoo al nostre, necessitarem modificar l'arxiu **/etc/profile**, de la següent manera:
 
- - Cercarem a la terminal : '**nano** /etc/profile'
+ - Cercarem a la terminal : `**nano** /etc/profile`
  - Baixarem fins abaix del arxiu, i afegirem les següents linies: 
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_016.png)
 
-- En aquest moment ja has habilitat el 'proxy', i ja pots realitzar la clonació del git.
+- En aquest moment ja has habilitat el `proxy`, i ja pots realitzar la clonació del **git**.
+
+(`git clone https://github.com/odoo/odoo.git -b 12.0 --depth=1`)
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_017.png)
 
