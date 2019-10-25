@@ -54,7 +54,7 @@ _**(no es necessaria l'instal·lació de postgres si fem servir turnkey lapp, ja
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_015.png)
 
-## 3.1 CONFIGURACIÓ PROXY, CLONACIÓ GIT `ODOO`
+### 3.1 CONFIGURACIÓ PROXY, CLONACIÓ GIT `ODOO`
 
 - En el moment de clonar el git de odoo al nostre, necessitarem modificar l'arxiu **/etc/profile**, de la següent manera:
 
@@ -63,12 +63,54 @@ _**(no es necessaria l'instal·lació de postgres si fem servir turnkey lapp, ja
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_016.png)
 
-- En aquest moment ja has habilitat el `proxy`, i ja pots realitzar la clonació del **git**.
+- En aquest moment ja has habilitat el `proxy`, i ja pots realitzar la clonació del **git**. (Però encara falta modificar els fitxers de conexió)
 
 (`git clone https://github.com/odoo/odoo.git -b 12.0 --depth=1`)
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_017.png)
 
+### 3.2 CONFIGURACIÓ FITXERS D'INTERNET
 
+- Arxius a modificar:
 
+ - **/etc/environment** (_Recorda:_ nano /etc/environment)
+019
 
+ - **/etc/apt/apt.conf** (_Recorda:_ nano /etc/apt/apt.conf)
+018
+
+- Realitzarem un `apt-get update` i veurem que es tot correcte
+
+020
+
+## 4. INSTAL·LACIÓ PYTHON
+
+ ## 4.1 INSTAL·LACIÓ INICIAL
+
+ - Comandes necessariès:
+
+021
+
+022
+023
+
+ Nomès per a versió **9,10,11** (Altres no ho necessiten).
+
+024
+
+ ## 4.2 ARXIU REQUERIMENTS.TXT
+
+ - `pip3 install -r ~/odoo-dev/odoo/requirements.txt`
+
+025
+
+ - `pip3 install num2words phonenumbers psycopg2-binary watchdog xlwt`
+
+026
+
+## 5. EXECUCIÓ ODOO
+
+- Arrel: ~/odoo-dev/odoo/odoo-bin
+- Necessitarem executar el **odoo-bin** de la següent forma: `./odoo-bin`
+
+027
