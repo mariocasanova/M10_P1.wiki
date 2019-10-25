@@ -4,7 +4,6 @@ Welcome to the M10_P1 wiki!
 Màquina virtual _**TURNKEY LAPP**_ - `https://www.turnkeylinux.org/lapp` (descarrega .VM)
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_008.png)
-008
 
 ## 1. TURNEKY LAPP
 
