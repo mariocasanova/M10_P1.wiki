@@ -116,3 +116,9 @@ _**(no es necessaria l'instal·lació de postgres si fem servir turnkey lapp, ja
 - Necessitarem executar el **odoo-bin** de la següent forma: `./odoo-bin`
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_027.png)
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_028.png)
+
+ ### 5.1 CONNEXIÓ AMB ODOO
+
+ - Odoo escolta el port **8096**, necessitarem anar al nostre navegador i navegar al link:
+ - `http://<<server-name>>:8069`
