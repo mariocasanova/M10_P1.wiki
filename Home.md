@@ -58,7 +58,7 @@ _**(no es necessaria l'instal·lació de postgres)**_
 
 - En el moment de clonar el git de odoo al nostre, necessitarem modificar l'arxiu **/etc/profile**, de la següent manera:
 
- - Cercarem a la terminal : `**nano** /etc/profile`
+ - Cercarem a la terminal : **nano /etc/profile**
  - Baixarem fins abaix del arxiu, i afegirem les següents linies: 
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_016.png)
