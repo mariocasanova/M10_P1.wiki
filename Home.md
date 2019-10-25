@@ -74,14 +74,16 @@ _**(no es necessaria l'instal·lació de postgres si fem servir turnkey lapp, ja
 - Arxius a modificar:
 
  - **/etc/environment** (_Recorda:_ nano /etc/environment)
-019
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_019.png)
 
  - **/etc/apt/apt.conf** (_Recorda:_ nano /etc/apt/apt.conf)
-018
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_018.png)
 
 - Realitzarem un `apt-get update` i veurem que es tot correcte
 
-020
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_020.png)
 
 ## 4. INSTAL·LACIÓ PYTHON
 
@@ -89,28 +91,28 @@ _**(no es necessaria l'instal·lació de postgres si fem servir turnkey lapp, ja
 
  - Comandes necessariès:
 
-021
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_021.png)
 
-022
-023
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_022.png)
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_023.png)
 
  Nomès per a versió **9,10,11** (Altres no ho necessiten).
 
-024
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_024.png)
 
  ## 4.2 ARXIU REQUERIMENTS.TXT
 
  - `pip3 install -r ~/odoo-dev/odoo/requirements.txt`
 
-025
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_025.png)
 
  - `pip3 install num2words phonenumbers psycopg2-binary watchdog xlwt`
 
-026
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_026.png)
 
 ## 5. EXECUCIÓ ODOO
 
 - Arrel: ~/odoo-dev/odoo/odoo-bin
 - Necessitarem executar el **odoo-bin** de la següent forma: `./odoo-bin`
 
-027
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_027.png)
