@@ -142,3 +142,65 @@ _**(no es necessaria l'instal·lació de postgres si fem servir turnkey lapp, ja
  - `psql -l`
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_032.png)
+
+## 6.1 CREACIÓ D'EMPRESA ODOO
+
+_Tornarem a entrar a odoo seguin't el pas_ ****
+
+- Anirem al nostre compte i desplegarem..
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_022.png)
+
+  - Seleccionarem **My Database**
+
+  - I la crearem **New Database**
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_023.png)
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_024.png)
+
+- I crearem la nostra empresa
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_025.png)
+
+- En aquest moment s'esta configurant..
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_026.png)
+
+  - Un cop aqui la nostra empresa ja esta creada
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_028.png)
+
+  - Tot seguit activarem la nostra base de dades en el correu
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_027.png)
+
+  - I serem redirigits fins aqui, aleshores anirem al nostre lloc web..
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_029.png)
+
+## 7. CREACIÓ DE VENTES
+
+- Anirem a l'icona de **ventes**
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_030.png)
+
+- Tot seguit ja serem al departament de vendes
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_031.png)
+
+  - Premem **!Empecemos!** botó, per empesar la configuració
+
+  - Un cop acabat, seguirem
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_032.png)
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_033.png)
+
+  - **Diseño de presupuesto**
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_034.png)
+
+  - **Payment method**
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_035.png)
+
+  - **Ejemplo de Presupuesto**
+
