@@ -273,3 +273,7 @@ _Tornarem a entrar a odoo seguin't el pas_ ****
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_055.png)
 
+- Aqui podem observar una de les nostres factures de venta
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_056.png)
+
