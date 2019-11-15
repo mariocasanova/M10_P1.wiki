@@ -204,3 +204,53 @@ _Tornarem a entrar a odoo seguin't el pas_ ****
 
   - **Ejemplo de Presupuesto**
 
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_036.png)
+
+   - I ja tindrem creat el nostre primer presupost
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_037.png)
+
+## 8. CREACIÓ DE UN CLIENT
+
+- Desplegarem **Pedidos** , i seleccionarem _Clientes_
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_038.png)
+
+- Crearem un de nou
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_039.png)
+
+- Podem observar un apartat en rectangle en la part baixa de la pantalla amb diferents apartats
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_042.png)
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_043.png)
+
+- Un cop acabat 
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_040.png)
+
+- I ja el podrem visualitzar al nostre apartat de clients
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_041.png)
+
+## 9. CREACIÓ D'UN PRODUCTE
+
+- Anirem al apartat **Producte** per empesar a crear els nostres productes
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_045.png)
+
+- Podrem observar que ja tenim un article simple creat de 1.00 **$**
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_046.png)
+
+- I crearem un de nou
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_047.png)
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_048.png)
+
+- I ja tindrem un nou producte!
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_049.png)
+
