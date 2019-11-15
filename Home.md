@@ -254,3 +254,22 @@ _Tornarem a entrar a odoo seguin't el pas_ ****
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_049.png)
 
+## 10. CREACIÓ D'UNA ORDRE DE VENDA
+
+- Apartat **Pedidos** - **pedidos**
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_050.png)
+
+- Un cop creat quedara aixi: (afegirem el producte creat anteriorment)
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_052.png)
+
+- Premem sobre l'icona **Cliente previsualizar** (Visualització del client)
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_053.png)
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_054.png)
+
+- L'acceptarem i firmarem!
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_055.png)
+
