@@ -277,3 +277,33 @@ _Tornarem a entrar a odoo seguin't el pas_ ****
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_056.png)
 
+
+## INSTAL·LACIÓ APLICATIU CRM
+
+- Tornarem al menú principal, premem el botó aplicacions i escollirem **CRM**
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_057.png)
+
+- Tot seguit crearem un nou usuari al menu principal un altre cop, **Ajustes** , dins d'ajustes anirem a **Usuarios y compañias** i crearem un nou usuari.
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_058.png)
+
+- Premem el link i afegim una contraseña per l'usuari
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_059.png)
+
+- Ara tornarem a **CRM**
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_060.png)
+
+- I escollirem l'usuari acabat de crear, i cambiarem l'apartat **Comercial** dins de:
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_061.png)
+
+## 12. CREACIÓ DE NOU FLUXE (CRM)
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_063.png)
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_064.png)
+
+
+
