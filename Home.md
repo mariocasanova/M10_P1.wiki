@@ -278,7 +278,7 @@ _Tornarem a entrar a odoo seguin't el pas_ ****
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_056.png)
 
 
-## INSTAL·LACIÓ APLICATIU CRM
+## 11. INSTAL·LACIÓ APLICATIU CRM
 
 - Tornarem al menú principal, premem el botó aplicacions i escollirem **CRM**
 
