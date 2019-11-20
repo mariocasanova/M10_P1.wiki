@@ -357,6 +357,10 @@ _Tornarem a entrar a odoo seguin't el pas_ ****
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_080.png)
 
+- I ara la nostra Activitat que anteriorment em afegit a la columna **Ganado**, es convertira en una oportunitat
+
+![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_086.png)
+
 ## 13 FEN'T SERVIR CALENDARI (reunions,discursos,events...)
 
 - Menu principal i premem sobre calendario
