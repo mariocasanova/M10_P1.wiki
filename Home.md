@@ -129,9 +129,11 @@ _**(no es necessaria l'instal·lació de postgres si fem servir turnkey lapp, ja
  ### 5.2 CREACIÓ DE BASE DE DADES DINS D'ODOO
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_030.png)
+
 - Omplenarem les dades i crearem la nostra bd.
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_031.png)
+
 - En aquest moment ja tens la teva base de dades creada!
 
 ## 6. CREACIÓ DE BASE DE DADES
@@ -191,18 +193,19 @@ _Tornarem a entrar a odoo seguin't el pas_ ****
   - Premem **!Empecemos!** botó, per empesar la configuració
 
   - Un cop acabat, seguirem
+
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_032.png)
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_033.png)
 
-  - **Diseño de presupuesto**
+  #### - Diseño de presupuesto
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_034.png)
 
-  - **Payment method**
+  #### - Payment method
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_035.png)
 
-  - **Ejemplo de Presupuesto**
+  #### - Ejemplo de Presupuesto
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci_036.png)
 
@@ -223,7 +226,6 @@ _Tornarem a entrar a odoo seguin't el pas_ ****
 - Podem observar un apartat en rectangle en la part baixa de la pantalla amb diferents apartats
 
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_042.png)
-
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_043.png)
 
 - Un cop acabat 
@@ -358,9 +360,11 @@ _Tornarem a entrar a odoo seguin't el pas_ ****
 ## 13 FEN'T SERVIR CALENDARI (reunions,discursos,events...)
 
 - Menu principal i premem sobre calendario
+
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_081.png)
 
 - Premem un dia i crearem un event
+
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_082.png)
 ![](https://github.com/mariocasanova/M10_P1/blob/master/Selecci%C3%B3_083.png)
 
